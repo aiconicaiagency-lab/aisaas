@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AiConic AI Agency - Enterprise AI SaaS Solutions | aiconicai.nl</title>
+    <meta name="description" content="Transform your business with cutting-edge AI SaaS solutions. Deploy intelligent systems that drive growth, efficiency, and innovation across your organization." />
+    <meta name="author" content="AiConic AI Agency" />
+    <meta name="keywords" content="AI SaaS, enterprise AI, AI solutions, artificial intelligence, machine learning, business automation" />
+    
+    <meta property="og:title" content="AiConic AI Agency - Enterprise AI SaaS Solutions" />
+    <meta property="og:description" content="Transform your business with cutting-edge AI SaaS solutions. Deploy intelligent systems that drive growth, efficiency, and innovation." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              border: 'hsl(214.3 31.8% 91.4%)',
+              input: 'hsl(214.3 31.8% 91.4%)',
+              ring: 'hsl(262.1 83.3% 57.8%)',
+              background: 'hsl(0 0% 100%)',
+              foreground: 'hsl(222.2 84% 4.9%)',
+              primary: {
+                DEFAULT: 'hsl(262.1 83.3% 57.8%)',
+                foreground: 'hsl(210 40% 98%)',
+              },
+              secondary: {
+                DEFAULT: 'hsl(210 40% 96.1%)',
+                foreground: 'hsl(222.2 47.4% 11.2%)',
+              },
+              destructive: {
+                DEFAULT: 'hsl(0 84.2% 60.2%)',
+                foreground: 'hsl(210 40% 98%)',
+              },
+              muted: {
+                DEFAULT: 'hsl(210 40% 96.1%)',
+                foreground: 'hsl(215.4 16.3% 46.9%)',
+              },
+              accent: {
+                DEFAULT: 'hsl(210 40% 96.1%)',
+                foreground: 'hsl(222.2 47.4% 11.2%)',
+              },
+              card: {
+                DEFAULT: 'hsl(0 0% 100%)',
+                foreground: 'hsl(222.2 84% 4.9%)',
+              },
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      }
+      
+      .gradient-primary {
+        background: linear-gradient(135deg, hsl(262.1 83.3% 57.8%), hsl(282 83% 47%));
+      }
+      
+      .text-gradient {
+        background: linear-gradient(135deg, hsl(262.1 83.3% 57.8%), hsl(282 83% 47%));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      
+      .shadow-smooth {
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      }
+      
+      .shadow-hero {
+        box-shadow: 0 10px 40px rgba(102, 126, 234, 0.3);
+      }
+      
+      .transition-smooth {
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 transition-smooth bg-white/95 backdrop-blur-lg shadow-smooth">
+      <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="/" class="text-3xl font-extrabold text-gradient">
+          AiConic
+        </a>
+
+        <ul class="hidden md:flex items-center gap-8">
+          <li>
+            <a href="#features" class="text-slate-600 hover:text-purple-600 transition-smooth font-medium">
+              Features
+            </a>
+          </li>
+          <li>
+            <a href="#solutions" class="text-slate-600 hover:text-purple-600 transition-smooth font-medium">
+              Solutions
+            </a>
+          </li>
+          <li>
+            <a href="#pricing" class="text-slate-600 hover:text-purple-600 transition-smooth font-medium">
+              Pricing
+            </a>
+          </li>
+          <li>
+            <a href="#about" class="text-slate-600 hover:text-purple-600 transition-smooth font-medium">
+              About
+            </a>
+          </li>
+        </ul>
+
+        <a href="https://cal.com/aiconic-ai-agency-ouewwd/intakegesprek-aiconic" target="_blank" rel="noopener noreferrer" class="gradient-primary hover:opacity-90 transition-smooth rounded-full px-6 py-2 font-semibold text-white inline-flex items-center justify-center">
+          Book Appointment
+        </a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 gradient-primary text-white relative overflow-hidden">
+      <div class="absolute inset-0 opacity-10">
+        <div class="absolute inset-0" style="background-image: repeating-linear-gradient(0deg, transparent, transparent 50px, rgba(255,255,255,0.1) 50px, rgba(255,255,255,0.1) 51px), repeating-linear-gradient(90deg, transparent, transparent 50px, rgba(255,255,255,0.1) 50px, rgba(255,255,255,0.1) 51px);"></div>
+      </div>
+      
+      <div class="container mx-auto max-w-5xl relative z-10 text-center">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+          Enterprise AI SaaS Solutions That Scale
+        </h1>
+        <p class="text-xl md:text-2xl mb-10 opacity-95 leading-relaxed max-w-3xl mx-auto">
+          Transform your business with cutting-edge AI software solutions. Deploy intelligent systems that drive growth, efficiency, and innovation across your organization.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-6 justify-center">
+          <a href="https://cal.com/aiconic-ai-agency-ouewwd/intakegesprek-aiconic" target="_blank" rel="noopener noreferrer" class="bg-white text-purple-600 hover:bg-white/90 shadow-hero hover:-translate-y-1 transition-smooth rounded-full px-8 py-4 text-lg font-bold inline-flex items-center justify-center">
+            Book Appointment
+          </a>
+          <a href="#features" class="border-2 border-white text-white hover:bg-white hover:text-purple-600 transition-smooth rounded-full px-8 py-4 text-lg font-bold inline-flex items-center justify-center">
+            Learn More
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 px-6 bg-slate-50">
+      <div class="container mx-auto max-w-7xl">
+        <h2 class="text-4xl md:text-5xl font-extrabold text-center mb-4 text-slate-900">
+          Powerful AI SaaS Platform
+        </h2>
+        <p class="text-xl text-center text-slate-600 mb-16 max-w-3xl mx-auto">
+          Everything you need to leverage AI in your business
+        </p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Feature 1 -->
+          <div class="bg-white p-8 rounded-2xl shadow-smooth hover:-translate-y-2 transition-smooth">
+            <div class="text-5xl mb-4">🚀</div>
+            <h3 class="text-2xl font-bold mb-3 text-slate-900">Rapid Deployment</h3>
+            <p class="text-slate-600 leading-relaxed">
+              Get your AI solutions up and running in days, not months. Our cloud-native platform ensures seamless integration with your existing infrastructure.
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="bg-white p-8 rounded-2xl shadow-smooth hover:-translate-y-2 transition-smooth">
+            <div class="text-5xl mb-4">🔒</div>
+            <h3 class="text-2xl font-bold mb-3 text-slate-900">Enterprise Security</h3>
+            <p class="text-slate-600 leading-relaxed">
+              Bank-level encryption and compliance with SOC 2, GDPR, and HIPAA standards. Your data security is our top priority.
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="bg-white p-8 rounded-2xl shadow-smooth hover:-translate-y-2 transition-smooth">
+            <div class="text-5xl mb-4">📊</div>
+            <h3 class="text-2xl font-bold mb-3 text-slate-900">Advanced Analytics</h3>
+            <p class="text-slate-600 leading-relaxed">
+              Real-time dashboards and comprehensive reporting give you actionable insights to drive strategic decisions.
+            </p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="bg-white p-8 rounded-2xl shadow-smooth hover:-translate-y-2 transition-smooth">
+            <div class="text-5xl mb-4">⚡</div>
+            <h3 class="text-2xl font-bold mb-3 text-slate-900">Scalable Architecture</h3>
+            <p class="text-slate-600 leading-relaxed">
+              Built to grow with your business. Handle millions of requests with auto-scaling infrastructure that adapts to your needs.
+            </p>
+          </div>
+
+          <!-- Feature 5 -->
+          <div class="bg-white p-8 rounded-2xl shadow-smooth hover:-translate-y-2 transition-smooth">
+            <div class="text-5xl mb-4">🤝</div>
+            <h3 class="text-2xl font-bold mb-3 text-slate-900">24/7 Support</h3>
+            <p class="text-slate-600 leading-relaxed">
+              Dedicated success team available around the clock to ensure your operations run smoothly without interruption.
+            </p>
+          </div>
+
+          <!-- Feature 6 -->
+          <div class="bg-white p-8 rounded-2xl shadow-smooth hover:-translate-y-2 transition-smooth">
+            <div class="text-5xl mb-4">🔄</div>
+            <h3 class="text-2xl font-bold mb-3 text-slate-900">Seamless Integration</h3>
+            <p class="text-slate-600 leading-relaxed">
+              Connect with 500+ enterprise tools and platforms through our robust API and pre-built integrations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 px-6 gradient-primary text-white">
+      <div class="container mx-auto max-w-7xl">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 text-center">
+          <div>
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-2">500+</h2>
+            <p class="text-lg md:text-xl opacity-90">Enterprise Clients</p>
+          </div>
+          <div>
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-2">99.9%</h2>
+            <p class="text-lg md:text-xl opacity-90">Uptime SLA</p>
+          </div>
+          <div>
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-2">2M+</h2>
+            <p class="text-lg md:text-xl opacity-90">Daily Transactions</p>
+          </div>
+          <div>
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-2">50+</h2>
+            <p class="text-lg md:text-xl opacity-90">Countries Served</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6 bg-white text-center">
+      <div class="container mx-auto max-w-4xl">
+        <h2 class="text-4xl md:text-5xl font-extrabold mb-6 text-slate-900">
+          Ready to Transform Your Business?
+        </h2>
+        <p class="text-xl md:text-2xl text-slate-600 mb-10 leading-relaxed">
+          Join hundreds of companies already leveraging our AI SaaS platform
+        </p>
+        <a href="https://cal.com/aiconic-ai-agency-ouewwd/intakegesprek-aiconic" target="_blank" rel="noopener noreferrer" class="gradient-primary hover:opacity-90 shadow-hero hover:-translate-y-1 transition-smooth rounded-full px-10 py-6 text-lg font-bold text-white inline-flex items-center justify-center">
+          Schedule a Consultation
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-white py-12 px-6">
+      <div class="container mx-auto max-w-7xl text-center">
+        <div class="flex flex-wrap justify-center gap-8 mb-8">
+          <a href="#privacy" class="text-slate-400 hover:text-white transition-smooth">
+            Privacy Policy
+          </a>
+          <a href="#terms" class="text-slate-400 hover:text-white transition-smooth">
+            Terms of Service
+          </a>
+          <a href="#security" class="text-slate-400 hover:text-white transition-smooth">
+            Security
+          </a>
+          <a href="mailto:info@aiconicagency.nl" class="text-slate-400 hover:text-white transition-smooth">
+            Contact
+          </a>
+        </div>
+        <p class="text-slate-400">&copy; 2025 AiConic AI Agency. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
